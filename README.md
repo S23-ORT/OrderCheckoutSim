@@ -14,7 +14,7 @@ the average wait to 36 s, above the target. c = 3 is unstable (ρ = 1.11).
 You need Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/S23-ORT/order-module-sim.git
+git clone https://github.com/S23-ORT/OrderCheckoutSim.git
 cd order-module-sim
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
@@ -30,12 +30,12 @@ python src/experiments.py --reps 20
 
 | File | Content |
 |---|---|
-| `results/p1_analytic.csv` | ρ, stability, M/M/c wait, Variant C effective ρ |
-| `results/p2_verification.csv` | simulated vs theoretical utilization and wait |
-| `results/p3_replications.csv` | one row per replication |
-| `results/p3_summary.csv` | mean and 95% confidence half-width for each c |
-| `results/p3_sensitivity.csv` | failure probability 0%, 1%, 5% |
-| `results/figures/*.png` | the three figures used in the report |
+| `analytic.csv` | ρ, stability, M/M/c wait, Variant C effective ρ |
+| `verification.csv` | simulated vs theoretical utilization and wait |
+| `replications.csv` | one row per replication |
+| `summary.csv` | mean and 95% confidence half-width for each c |
+| `sensitivity.csv` | failure probability 0%, 1%, 5% |
+| `*.png` | the three figures used in the report |
 
 Seeds are fixed (`BASE_SEED = 363000`), so every run gives the same numbers. The
 same seed is used for every c (common random numbers).
