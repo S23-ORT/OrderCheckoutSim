@@ -14,7 +14,7 @@ the average wait to 36 s, above the target. c = 3 is unstable (ρ = 1.11).
 You need Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/<team-account>/order-module-sim.git
+git clone https://github.com/S23-ORT/order-module-sim.git
 cd order-module-sim
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
