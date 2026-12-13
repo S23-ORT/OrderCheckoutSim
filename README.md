@@ -20,10 +20,10 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
-python src/analytic.py          # P1: utilization and stability for c = 3..6
-python src/model.py             # quick check: one replication for c = 3, 4, 5
-python src/experiments.py       # P2 + P3: everything (about 15-30 s)
-python src/experiments.py --reps 20   # the minimum number of replications
+python src/analytic.py
+python src/model.py
+python src/experiments.py
+python src/experiments.py --reps 20
 ```
 
 `experiments.py` writes:
